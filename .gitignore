@@ -1,0 +1,25 @@
+# Raw competition data (large parquet files — download via Kaggle)
+ts-forecasting/
+*.parquet
+
+# Submissions (large; rebuilt by notebook)
+submission.csv
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Scratch
+Untitled.ipynb
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
